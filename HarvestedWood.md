@@ -25,7 +25,7 @@ To evaluate the climate impact of harvested wood in California I use harvested r
 ![flow](https://www.lucidchart.com/publicSegments/view/fb78eea4-7fba-4a78-8e98-25fdd66a3df2/image.png)
 
 ### Emissions from non-commercial management residuals
-*Note: Residues from non-commercial management activities are assumed to be small in comparison with logging residues. In addition, there is presently no empirical data available. As such, estimating these volumes has not been prioritied. I have attempted to provide an estimate for public lands in the National Forest System.  
+*Note: Residues from non-commercial management activities are assumed to be small in comparison with logging residues. In addition, there is presently no empirical data available. As such, estimating these volumes has not been prioritied. I have attempted to provide an estimate for public lands in the National Forest System.*
 The TPO in California does not report wood volume produced from non-commercial management activities. This includes management activities such as pre-commercial thinning, sanitation thinning, and fuels reduction thinning. To estimate the volume of material produced from these activities we use the following sources:
 
 1. **Public lands:** The USFS Forest Service Activity Tracking System (FACTS) reports management activities conducted on National Forest System Lands. To ensure estimates of biomass volume using FACTS are not duplicative of reported volume in the TPO a series of filters are applied to the FACTS attributes to identify only non-commercial management activities.

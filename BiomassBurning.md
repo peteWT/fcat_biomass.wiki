@@ -2,6 +2,13 @@
 
 ![process](https://www.lucidchart.com/publicSegments/view/0199fdbb-bc60-4ec7-854c-a4ce2a3c4e66/image.png)
 
+### Key Findings
+* Baseline emissions of Greenhouse Gas and Short Lived Climate Pollutant emissions from burning of forest management residuals can be estimated and should be considered in any forest management emsissions baseline.
+* Total emissions from pile burning of foreat management resulals includine SLCP and GHG components extrapolated from CARB emissions inventory is XXX MTCO2e
+
+
+### Estimating black carbon emissions from biomass burning
+
 Emissions from forest biomass burning are published in the most current [statewide emissions inventory](http://www.arb.ca.gov/ei/ei.htm) maintained by the California Air Resources Board. The Criteria Air Pollutant (CPE) emissions inventory and the Greenhouse Gas (GHG) emissions inventory are both necessary sources for establishing aggregate annual climate-forcing emissions. The GHG inventory captures gasses with radiative forcing properties but does not capture elemental carbon or black carbon (BC) emissions which have strong radiative forcing properties. While the [Short Lived Climate Pollutant Strategy](https://docs.google.com/uc?id=0B9-9Vlx0SkkFWmxxQ2xtSkNxSlU&export=download) recognizes the importance of forest biomass management it does not publish an emission estimate fro BC.
 
  The California Air Resources Board has published [criteria air pollutant emissions estimates for 2015](http://www.arb.ca.gov/ei/emissiondata.htm). Particulate matter as reported in the criteria air pollutant emissions inventory contains black carbon which is a strong short lived climate pollutant.
