@@ -3,7 +3,7 @@
 ![system](https://www.lucidchart.com/publicSegments/view/52a1774e-7722-4ebf-8e1a-e8fc6837bfee/image.png)
 ### Key Findings
 
-+ Harvested wood in California resulted in avoided emissions of XXX MMTCO2e
++ Harvested wood in California in 2012 resulted in avoided emissions of 4 MMTCO2e
 + Logging residuals not used in bioenergy production contributed emissions of XXX MMTCO2e
 + Un-utilized slash from non-commercial management activities on National Forest System lands contributed emissions of XXX MMTCO2e
 + Forest Inventory and Analysis re-sample data has been used in the southeast to quantify removals resulting from non-commercial management activity and could be used for this purpose in California
@@ -23,6 +23,68 @@ Wood harvested from California's forests is used in construction, landscaping an
 ### Displacement Factors Applied to Timber Products Output
 To evaluate the climate impact of harvested wood in California I use harvested roundwood estimates from the [Timber Products Output (TPO)](http://srsfia2.fs.fed.us/php/tpo_2009/tpo_rpa_int1.php) database. We use two estimates of the DF applied to the harvested wood reported in the TPO based on weather logging residuals are used in bioenergy or left in the woods to decompse or burn. 
 ![flow](https://www.lucidchart.com/publicSegments/view/fb78eea4-7fba-4a78-8e98-25fdd66a3df2/image.png)
+
+We use displacement factors reported by Sathre and O'Connor ([Table 3](https://docs.google.com/spreadsheets/d/13UQtRfNBSJ81PXxbYSnB2LrjHePNcvhJhrsxRBjHpoY/pubhtml?gid=546564075&single=true)) applied to the reported volums fromthe TPO. The following references are used to arrive at a displacement factor for harvested roundwood without logging residue utilization.
+| reference               |   displacement factor |
+|:------------------------|----------------------:|
+| Eriksson et al. (2007)  |                   1.7 |
+| Eriksson et al. (2007)  |                   2.2 |
+| Salazar and Meil (2009) |                   4.9 |
+| Werner et al. (2005)    |                   1.7 |
+
+We use an average of the DF reported here of **2.625** tCO2e/t finished wood product.
+
+For harvested roundwood with logging residue utilization the following studies are used.
+| reference                 |   displacement factor |
+|:--------------------------|----------------------:|
+| Eriksson et al. (2007)    |                   1.9 |
+| Eriksson et al. (2007)    |                   2.5 |
+| Gustavsson et al. (2006)  |                   4   |
+| Gustavsson et al. (2006)  |                   5.6 |
+| Gustavsson et al. (2006)  |                   2.2 |
+| Gustavsson et al. (2006)  |                   3.3 |
+| Pingoud and Perala (2000) |                   3.2 |
+
+We use an average of the DF reported here of **3.243** tCO2e/t finished wood product.
+
+TPO is reported in terms of roundwood harvested for products. The displacement factors presented in Sathre and O'Connonr are in terms of tons of finished wood products. Therefore we must assume a milling efficiency to convert TPO estimates to finished wood products. We assume a milling efficiency of 0.5.
+
+Further, TPO is reported in in cubic feet and the DF implies a mass unit. To convert cubic meters to a mass unit we use the average wood density of harvested volume in California weighted by species. Harvest volume by species is reported in McIver and Morgan ([Table 4](https://docs.google.com/spreadsheets/d/138FWlGeW57MKdcz2UkWxtWV4o50SZO8sduB1R6JOFp8/pubhtml?gid=393414465&single=true)). The resulting weighted average wood density used here is **27.94 lbs/cuft**. 
+
+McIver and Morgan report the percent of harvest used as bioenergy feedstock. From personal communications with [Chelsea McIver](http://www.bber.umt.edu/staff/mciver.asp), all bioenergy feedstock reported is sourced in-woods (ie, not mill residues).
+|   year |   bioenergy % of harvest |
+|-------:|-------------------------:|
+|   2000 |                    0.024 |
+|   2006 |                    0.036 |
+|   2012 |                    0.082 |
+
+The TPO reports the total logging residues produced from the states harvest. 
+
+|    | Ownership       |   Roundwood Products |   Loggin Residues |   Year |
+|---:|:----------------|---------------------:|------------------:|-------:|
+|  0 | National Forest |                 72.4 |              20.7 |   2012 |
+|  1 | Other Public    |                 16.2 |               3.4 |   2012 |
+|  2 | Forest Industry |                328.9 |              72.4 |   2012 |
+|  3 | Other Private   |                 53   |              11.2 |   2012 |
+|  4 | National Forest |                 52.8 |              16.3 |   2006 |
+|  5 | Other Public    |                  1.1 |               0.3 |   2006 |
+|  6 | Forest Industry |                274.3 |              59.6 |   2006 |
+|  7 | Other Private   |                139.2 |              33.2 |   2006 |
+|  8 | National Forest |                 90.8 |              22.6 |   2000 |
+|  9 | Other Public    |                  5.2 |               1.6 |   2000 |
+| 10 | Forest Industry |                372.5 |              70.6 |   2000 |
+| 11 | Other Private   |                159.4 |              49.1 |   2000 |
+| 12 | National Forest |                132.1 |              11.2 |   1994 |
+| 13 | Other Public    |                 24.7 |               4.3 |   1994 |
+| 14 | Forest Industry |                396.1 |              63.1 |   1994 |
+| 15 | Other Private   |                174.7 |              22.3 |   1994 |
+
+The ratio of harvested volume to which we can apply a displacement factor reflecting bioenergy use of logging residuals can be calculated based on the ratio of reported consumption of logging residuals in bioenergy by McIver and Morgan to the total logging residuals reported in the TPO. McIver and Morgan report bioenergy consumption from 2000 forward. For years previous, we use the average bioenergy consumption from 2000 -- 2012. 
+
+To calculate the total emissions reduction resulting from California's timber harvest, we apply the appropriate displacement factor (with or without logging residual utilization) to the commensurate fraction of harvested roundwood. The results are shown in the following chart.
+
+![em_reduc](https://raw.githubusercontent.com/peteWT/fcat_biomass/master/graphics/harv_em_reductions.png)
+
 
 ### Emissions from non-commercial management residuals
 *Note: Residues from non-commercial management activities are assumed to be small in comparison with logging residues. In addition, there is presently no empirical data available. As such, estimating these volumes has not been prioritied. I have attempted to provide an estimate for public lands in the National Forest System.*
@@ -52,3 +114,12 @@ Data from TPO does not account for forest management activities that do not resu
 - [x] Public lands logging residuals
 - [x] Private lands logging residuals
 
+### References
+
+Mciver CP, Meek JP, Scudder MG, Sorenson CB, Morgan TA, Christensen GA. California’s Forest Products Industry and Timber Harvest. Portland, OR; 2012. [https://docs.google.com/uc?id=0B9-9Vlx0SkkFRHk5c2czeFR2WTQ&export=download](https://docs.google.com/uc?id=0B9-9Vlx0SkkFRHk5c2czeFR2WTQ&export=download)
+ 
+Sathre R, O’Connor J. Meta-analysis of greenhouse gas displacement factors of wood product substitution. Environ Sci Policy [Internet]. 2010 Apr;13(2):104–14. Available from: [https://docs.google.com/uc?id=0B9-9Vlx0SkkFNjVGU0NrTm9HZ3M&export=download](https://docs.google.com/uc?id=0B9-9Vlx0SkkFNjVGU0NrTm9HZ3M&export=download)
+
+Gustavsson L, Pingoud K, Sathre R. Carbon Dioxide Balance of Wood Substitution: Comparing Concrete- and Wood-Framed Buildings. Mitig Adapt Strateg Glob Chang [Internet]. 2006 May;11(3):667–91. Available from: [https://docs.google.com/uc?id=0B9-9Vlx0SkkFMS1Jb2VwV2FfR2M&export=download](https://docs.google.com/uc?id=0B9-9Vlx0SkkFMS1Jb2VwV2FfR2M&export=download)
+
+Eriksson E, Gillespie AR, Gustavsson L, Langvall O, Olsson M, Sathre R, et al. Integrated carbon analysis of forest management practices and wood substitution. Can J For Res [Internet]. 2007 Mar;37(3):671–81. Available from: [https://docs.google.com/uc?id=0B9-9Vlx0SkkFcEduQUozRzVja28&export=download](https://docs.google.com/uc?id=0B9-9Vlx0SkkFcEduQUozRzVja28&export=download)
