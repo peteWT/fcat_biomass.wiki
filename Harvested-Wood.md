@@ -24,7 +24,8 @@ Wood harvested from California's forests is used in construction, landscaping an
 To evaluate the climate impact of harvested wood in California I use harvested roundwood estimates from the [Timber Products Output (TPO)](http://srsfia2.fs.fed.us/php/tpo_2009/tpo_rpa_int1.php) database. We use two estimates of the DF applied to the harvested wood reported in the TPO based on weather logging residuals are used in bioenergy or left in the woods to decompse or burn. 
 ![flow](https://www.lucidchart.com/publicSegments/view/fb78eea4-7fba-4a78-8e98-25fdd66a3df2/image.png)
 
-We use displacement factors reported by Sathre and O'Connor ([Table 3](https://docs.google.com/spreadsheets/d/13UQtRfNBSJ81PXxbYSnB2LrjHePNcvhJhrsxRBjHpoY/pubhtml?gid=546564075&single=true)) applied to the reported volums fromthe TPO. The following references are used to arrive at a displacement factor for harvested roundwood without logging residue utilization.
+We use displacement factors reported by Sathre and O'Connor ([Table 3](https://docs.google.com/spreadsheets/d/13UQtRfNBSJ81PXxbYSnB2LrjHePNcvhJhrsxRBjHpoY/pubhtml?gid=546564075&single=true)) applied to the reported volumes from the TPO. The following references are used to arrive at a displacement factor for harvested roundwood without logging residue utilization.
+
 | reference               |   displacement factor |
 |:------------------------|----------------------:|
 | Eriksson et al. (2007)  |                   1.7 |
@@ -35,6 +36,7 @@ We use displacement factors reported by Sathre and O'Connor ([Table 3](https://d
 We use an average of the DF reported here of **2.625** tCO2e/t finished wood product.
 
 For harvested roundwood with logging residue utilization the following studies are used.
+
 | reference                 |   displacement factor |
 |:--------------------------|----------------------:|
 | Eriksson et al. (2007)    |                   1.9 |
@@ -52,11 +54,13 @@ TPO is reported in terms of roundwood harvested for products. The displacement f
 Further, TPO is reported in in cubic feet and the DF implies a mass unit. To convert cubic meters to a mass unit we use the average wood density of harvested volume in California weighted by species. Harvest volume by species is reported in McIver and Morgan ([Table 4](https://docs.google.com/spreadsheets/d/138FWlGeW57MKdcz2UkWxtWV4o50SZO8sduB1R6JOFp8/pubhtml?gid=393414465&single=true)). The resulting weighted average wood density used here is **27.94 lbs/cuft**. 
 
 McIver and Morgan report the percent of harvest used as bioenergy feedstock. From personal communications with [Chelsea McIver](http://www.bber.umt.edu/staff/mciver.asp), all bioenergy feedstock reported is sourced in-woods (ie, not mill residues).
-|   year |   bioenergy % of harvest |
-|-------:|-------------------------:|
-|   2000 |                    0.024 |
-|   2006 |                    0.036 |
-|   2012 |                    0.082 |
+
+|    |   year |   bioenergy % of harvest |
+|---:|-------:|-------------------------:|
+|  0 |   2000 |                    0.024 |
+|  1 |   2006 |                    0.036 |
+|  2 |   2012 |                    0.082 |
+
 
 The TPO reports the total logging residues produced from the states harvest. 
 
