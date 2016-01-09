@@ -93,6 +93,7 @@ To calculate the total emissions reduction resulting from California's timber ha
 From logging residuals not used in bioenergy, emmisions are produced from combustion of the residual material or from decomposition of the material over time. To calculate the ratio of burned to decompsed logging residues I begin with the CARB estimate of PM2.5 produced from forest management.
 #### Estimate biomass from PM2.5
 To estimate total biomass from PM2.5 I assume 90% consumption of biomass in piles and use the relationship of pile tonnage to PM emissions calculated using the [Piled Fuels Biomass and Emissions Calculator](http://depts.washington.edu/nwfire/piles/) provided by the Washington State Department of Natural resources. This calculator is based on the [Consume](http://www.fs.fed.us/pnw/fera/research/smoke/consume/index.shtml) fire behavior model published by the US Forest Service.
+
 |    |   YEAR | EICSOUN           |   an_pm25_av |   biomass |
 |---:|-------:|:------------------|-------------:|----------:|
 |  0 |   2000 | FOREST MANAGEMENT |      5474.31 |    901120 |
