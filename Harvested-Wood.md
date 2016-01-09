@@ -127,3 +127,7 @@ Sathre R, O’Connor J. Meta-analysis of greenhouse gas displacement factors of 
 Gustavsson L, Pingoud K, Sathre R. Carbon Dioxide Balance of Wood Substitution: Comparing Concrete- and Wood-Framed Buildings. Mitig Adapt Strateg Glob Chang [Internet]. 2006 May;11(3):667–91. Available from: [https://docs.google.com/uc?id=0B9-9Vlx0SkkFMS1Jb2VwV2FfR2M&export=download](https://docs.google.com/uc?id=0B9-9Vlx0SkkFMS1Jb2VwV2FfR2M&export=download)
 
 Eriksson E, Gillespie AR, Gustavsson L, Langvall O, Olsson M, Sathre R, et al. Integrated carbon analysis of forest management practices and wood substitution. Can J For Res [Internet]. 2007 Mar;37(3):671–81. Available from: [https://docs.google.com/uc?id=0B9-9Vlx0SkkFcEduQUozRzVja28&export=download](https://docs.google.com/uc?id=0B9-9Vlx0SkkFcEduQUozRzVja28&export=download)
+
+Pingoud K, Perälä A, Pussinen A. Carbon dynamics in wood products. Mitig Adapt Strateg Glob Chang [Internet]. 2001;6(2):91–111. Available from: http://link.springer.com/article/10.1023/A:1011353806845
+
+Salazar J, Meil J. Prospects for carbon-neutral housing: the influence of greater wood use on the carbon footprint of a single-family residence. J Clean Prod [Internet]. 2009 Nov;17(17):1563–71. Available from: [https://docs.google.com/uc?id=0B9-9Vlx0SkkFQTByZEU1eWtHZWs&export=download](https://docs.google.com/uc?id=0B9-9Vlx0SkkFQTByZEU1eWtHZWs&export=download)
