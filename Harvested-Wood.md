@@ -21,10 +21,10 @@ Wood harvested from California's forests is used in construction, landscaping an
 
 
 ### Displacement Factors Applied to Timber Products Output
-To evaluate the climate impact of harvested wood in California I use harvested roundwood estimates from the [Timber Products Output (TPO)](http://srsfia2.fs.fed.us/php/tpo_2009/tpo_rpa_int1.php) database. We use two estimates of the DF applied to the harvested wood reported in the TPO based on weather logging residuals are used in bioenergy or left in the woods to decompse or burn. 
+To evaluate the climate impact of harvested wood in California I use harvested roundwood estimates from the [Timber Products Output (TPO)](http://srsfia2.fs.fed.us/php/tpo_2009/tpo_rpa_int1.php) database. I use two estimates of the DF applied to the harvested wood reported in the TPO based on weather logging residuals are used in bioenergy or left in the woods to decompse or burn. 
 ![flow](https://www.lucidchart.com/publicSegments/view/fb78eea4-7fba-4a78-8e98-25fdd66a3df2/image.png)
 
-We use displacement factors reported by Sathre and O'Connor ([Table 3](https://docs.google.com/spreadsheets/d/13UQtRfNBSJ81PXxbYSnB2LrjHePNcvhJhrsxRBjHpoY/pubhtml?gid=546564075&single=true)) applied to the reported volumes from the TPO. The following references are used to arrive at a displacement factor for harvested roundwood without logging residue utilization.
+I use displacement factors reported by Sathre and O'Connor ([Table 3](https://docs.google.com/spreadsheets/d/13UQtRfNBSJ81PXxbYSnB2LrjHePNcvhJhrsxRBjHpoY/pubhtml?gid=546564075&single=true)) applied to the reported volumes from the TPO. The following references are used to arrive at a displacement factor for harvested roundwood without logging residue utilization.
 
 | reference               |   displacement factor |
 |:------------------------|----------------------:|
@@ -33,7 +33,7 @@ We use displacement factors reported by Sathre and O'Connor ([Table 3](https://d
 | Salazar and Meil (2009) |                   4.9 |
 | Werner et al. (2005)    |                   1.7 |
 
-We use an average of the DF reported here of **2.625** tCO2e/t finished wood product.
+I use an average of the DF reported here of **2.625** tCO2e/t finished wood product.
 
 For harvested roundwood with logging residue utilization the following studies are used.
 
@@ -47,9 +47,9 @@ For harvested roundwood with logging residue utilization the following studies a
 | Gustavsson et al. (2006)  |                   3.3 |
 | Pingoud and Perala (2000) |                   3.2 |
 
-We use an average of the DF reported here of **3.243** tCO2e/t finished wood product.
+I use an average of the DF reported here of **3.243** tCO2e/t finished wood product.
 
-TPO is reported in terms of roundwood harvested for products. The displacement factors presented in Sathre and O'Connonr are in terms of tons of finished wood products. Therefore we must assume a milling efficiency to convert TPO estimates to finished wood products. We assume a milling efficiency of 0.5.
+TPO is reported in terms of roundwood harvested for products. The displacement factors presented in Sathre and O'Connonr are in terms of tons of finished wood products. Therefore we must assume a milling efficiency to convert TPO estimates to finished wood products. I assume a milling efficiency of 0.5.
 
 Further, TPO is reported in in cubic feet and the DF implies a mass unit. To convert cubic meters to a mass unit we use the average wood density of harvested volume in California weighted by species. Harvest volume by species is reported in McIver and Morgan ([Table 4](https://docs.google.com/spreadsheets/d/138FWlGeW57MKdcz2UkWxtWV4o50SZO8sduB1R6JOFp8/pubhtml?gid=393414465&single=true)). The resulting weighted average wood density used here is **27.94 lbs/cuft**. 
 
@@ -89,9 +89,22 @@ To calculate the total emissions reduction resulting from California's timber ha
 
 ![em_reduc](https://raw.githubusercontent.com/peteWT/fcat_biomass/master/graphics/harv_em_reductions.png)
 
+### Emissions from un-utilized logging residues
+From logging residuals not used in bioenergy, emmisions are produced from combustion of the residual material or from decomposition of the material over time. To calculate the ratio of burned to decompsed logging residues I begin with the CARB estimate of PM2.5 produced from forest management.
+#### Estimate biomass from PM2.5
+To estimate total biomass from PM2.5 I assume 90% consumption of biomass in piles and use the relationship of pile tonnage to PM emissions calculated using the [Piled Fuels Biomass and Emissions Calculator](http://depts.washington.edu/nwfire/piles/) provided by the Washington State Department of Natural resources. This calculator is based on the [Consume](http://www.fs.fed.us/pnw/fera/research/smoke/consume/index.shtml) fire behavior model published by the US Forest Service.
+|    |   YEAR | EICSOUN           |   an_pm25_av |   biomass |
+|---:|-------:|:------------------|-------------:|----------:|
+|  0 |   2000 | FOREST MANAGEMENT |      5474.31 |    901120 |
+|  1 |   2005 | FOREST MANAGEMENT |      5474.31 |    901120 |
+|  2 |   2010 | FOREST MANAGEMENT |      5474.31 |    901120 |
+|  3 |   2012 | FOREST MANAGEMENT |      5477.3  |    901613 |
+|  4 |   2015 | FOREST MANAGEMENT |      5480.51 |    902142 |
 
 ### Emissions from non-commercial management residuals
 *Note: Residues from non-commercial management activities are assumed to be small in comparison with logging residues. In addition, there is presently no empirical data available. As such, estimating these volumes has not been prioritied. I have attempted to provide an estimate for public lands in the National Forest System.*
+
+
 The TPO in California does not report wood volume produced from non-commercial management activities. This includes management activities such as pre-commercial thinning, sanitation thinning, and fuels reduction thinning. To estimate the volume of material produced from these activities we use the following sources:
 
 1. **Public lands:** The USFS Forest Service Activity Tracking System (FACTS) reports management activities conducted on National Forest System Lands. To ensure estimates of biomass volume using FACTS are not duplicative of reported volume in the TPO a series of filters are applied to the FACTS attributes to identify only non-commercial management activities.
@@ -99,7 +112,7 @@ The TPO in California does not report wood volume produced from non-commercial m
 
 
 #### Forest Service Activity Tracking System (FACTS)
-Data from TPO does not account for forest management activities that do not result in commercial products (timber sales, biomass sales). The USFS [reports](http://data.fs.usda.gov/geodata/edw/datasets.php?dsetParent=Activities) Hazardous Fuels Treatment (HFT) activities as well as Timber Sales (TS) derived from the FACTS database. We use these two data sets to estimate the number of acres treated that did not produce commercial material (sawlogs or biomass) and where burning was not used. The first step is to eliminate all treatments in the HFT data set that included timber sales. We accomplish this by eliminating all rows in the HFT data set that have identical `FACTS_ID` fields in the TS dataset. We further filter the HFT dataset by removing any planned but not executed treatments (`nbr_units1 >0` below -- `nbr_units1` references `NBR_UNITS_ACCOMPLISHED` in the USFS dataset, see metadata for HFT [here](http://data.fs.usda.gov/geodata/edw/edw_resources/meta/S_USA.Activity_HazFuelTrt_PL.xml)), and use text matching in the 'ACTIVITY' and 'METHOD' fields to remove any rows that contain reference to 'burning' or 'fire'. Finally, we remove all rows that that reference 'Biomass' in the method category as it is assumed that this means material was removed for bioenergy.We use a range of 10-35 BDT/acre to convert acres reported in FACTS to volume. The following table presents descriptive statistics for estimates of residual unutilized wood biomass on an annual basis in million cubic feet.
+Data from TPO does not account for forest management activities that do not result in commercial products (timber sales, biomass sales). The USFS [reports](http://data.fs.usda.gov/geodata/edw/datasets.php?dsetParent=Activities) Hazardous Fuels Treatment (HFT) activities as well as Timber Sales (TS) derived from the FACTS database. I use these two data sets to estimate the number of acres treated that did not produce commercial material (sawlogs or biomass) and where burning was not used. The first step is to eliminate all treatments in the HFT data set that included timber sales. I accomplish this by eliminating all rows in the HFT data set that have identical `FACTS_ID` fields in the TS dataset. I further filter the HFT dataset by removing any planned but not executed treatments (`nbr_units1 >0` below -- `nbr_units1` references `NBR_UNITS_ACCOMPLISHED` in the USFS dataset, see metadata for HFT [here](http://data.fs.usda.gov/geodata/edw/edw_resources/meta/S_USA.Activity_HazFuelTrt_PL.xml)), and use text matching in the 'ACTIVITY' and 'METHOD' fields to remove any rows that contain reference to 'burning' or 'fire'. Finally, we remove all rows that that reference 'Biomass' in the method category as it is assumed that this means material was removed for bioenergy.I use a range of 10-35 BDT/acre to convert acres reported in FACTS to volume. The following table presents descriptive statistics for estimates of residual unutilized wood biomass on an annual basis in million cubic feet.
 
 |       |   nf_ncmr |    nf_lr |   opriv_lr |    fi_lr |   opub_lr |
 |:------|----------:|---------:|-----------:|---------:|----------:|
