@@ -64,7 +64,7 @@ McIver and Morgan report the percent of harvest used as bioenergy feedstock. Fro
 
 The TPO reports the total logging residues produced from the states harvest. 
 
-|    | Ownership       |   Roundwood Products |   Loggin Residues |   Year |
+|    | Ownership       |   Roundwood Products |   Logging Residues |   Year |
 |---:|:----------------|---------------------:|------------------:|-------:|
 |  0 | National Forest |                 72.4 |              20.7 |   2012 |
 |  1 | Other Public    |                 16.2 |               3.4 |   2012 |
@@ -92,15 +92,36 @@ To calculate the total emissions reduction resulting from California's timber ha
 ### Emissions from un-utilized logging residues
 From logging residuals not used in bioenergy, emmisions are produced from combustion of the residual material or from decomposition of the material over time. To calculate the ratio of burned to decompsed logging residues I begin with the CARB estimate of PM2.5 produced from forest management.
 #### Estimate biomass from PM2.5
-To estimate total biomass from PM2.5 I assume 90% consumption of biomass in piles and use the relationship of pile tonnage to PM emissions calculated using the [Piled Fuels Biomass and Emissions Calculator](http://depts.washington.edu/nwfire/piles/) provided by the Washington State Department of Natural resources. This calculator is based on the [Consume](http://www.fs.fed.us/pnw/fera/research/smoke/consume/index.shtml) fire behavior model published by the US Forest Service.
+To estimate total biomass from PM2.5 I assume 90% consumption of biomass in piles and use the relationship of pile tonnage to PM emissions calculated using the [Piled Fuels Biomass and Emissions Calculator](http://depts.washington.edu/nwfire/piles/) provided by the Washington State Department of Natural Resources. This calculator is based on the [Consume](http://www.fs.fed.us/pnw/fera/research/smoke/consume/index.shtml) fire behavior model published by the US Forest Service.
 
-|    |   YEAR | EICSOUN           |   an_pm25_av |   biomass |
+|    |   YEAR | EICSOUN           |   Annual PM 2.5(t) |   Biomass (BDT) |
 |---:|-------:|:------------------|-------------:|----------:|
 |  0 |   2000 | FOREST MANAGEMENT |      5474.31 |    901120 |
 |  1 |   2005 | FOREST MANAGEMENT |      5474.31 |    901120 |
 |  2 |   2010 | FOREST MANAGEMENT |      5474.31 |    901120 |
 |  3 |   2012 | FOREST MANAGEMENT |      5477.3  |    901613 |
 |  4 |   2015 | FOREST MANAGEMENT |      5480.51 |    902142 |
+
+Total emissions resulting from pile burned forest management residuals can then be derived for the two greenhouse gasses produced from pile burning (CO2, CH4) and from Black Carbon:
+
+|    |   Year | Emissions source   |     CO2 (t) |   CH4 (tCO2e) |   BC (tCO2e) |   Pile Burn Total (tCO2e) |
+|---:|-------:|:-------------------|------------:|--------------:|-------------:|--------------------------:|
+|  0 |   2000 | FOREST MANAGEMENT  | 1.34928e+06 |        127280 |       248255 |               1.72481e+06 |
+|  1 |   2005 | FOREST MANAGEMENT  | 1.34928e+06 |        127280 |       248255 |               1.72481e+06 |
+|  2 |   2010 | FOREST MANAGEMENT  | 1.34928e+06 |        127280 |       248255 |               1.72481e+06 |
+|  3 |   2012 | FOREST MANAGEMENT  | 1.35002e+06 |        127349 |       248391 |               1.72576e+06 |
+|  4 |   2015 | FOREST MANAGEMENT  | 1.35081e+06 |        127424 |       248536 |               1.72677e+06 |
+
+#### Emissions from decomposition of un-utilized forest management residuals
+
+Un-utilized residual biomass not consumed in pile burns decomposes over time resulting in emission of methane and carbon dioxide. To provide a full picture of the emissions from residual material produced from commercial timber harvesting in California, decomposition of unutilized logging residuals left on-site that are not burned must be accounted for. To establish the fraction of logging residue that is left to decompose, residues burned and used in bioenergy are subtracted from the total reported by the TPO:
+![bio_decomp](http://mathurl.com/h5ns5j4.png)
+
+To calculate the GHG emissions from decomposition of piles we use the following equation:
+
+![gwp_decomp](http://mathurl.com/jzspdak.png)
+
+
 
 ### Emissions from non-commercial management residuals
 *Note: Residues from non-commercial management activities are assumed to be small in comparison with logging residues. In addition, there is presently no empirical data available. As such, estimating these volumes has not been prioritied. I have attempted to provide an estimate for public lands in the National Forest System.*
