@@ -49,6 +49,9 @@ In addition the [CARB's 1994 greenhouse gas emissions inventory](http://www.arb.
 |  0 | Forest and rangeland fires | 2.0194   |
 |  1 | Timber harvest slash       | 0.155267 |
 
+
+# TODO: Compare with co2 - pm ratio in Consume
+
 To arrive at an estimate of total annual emissions from burning forest management residuals in CO2 equivalent terms from published CARB estimates we can combine the CO2 emissions reported for 2004 in the LULUC Biodegradable Carbon Emissions and Sinks with black carbon emissions extrapolated from the CARB Criteria Air Pollutant Emissions inventory estimates. The dime discrepancy between the 2004 and 2015 is acknowledged as an irreconcilable source of uncertainty in this estimation among others. This does however reflect that a baseline of substantial emissions from forest management residuals has been reported in CARB emissions inventories and should be recognized as a baseline condition. We find that a rough estimate of CO2e emissions from pile burning annual approaches 1 Mt CO2e.
 
 |    |   Mt CO2e | Source               |
