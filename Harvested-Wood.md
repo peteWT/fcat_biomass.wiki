@@ -4,7 +4,9 @@
 ### Key Findings
 
 + Harvested wood in California in 2012 resulted in avoided emissions of 4 MMTCO2e
-+ Logging residuals not used in bioenergy production contributed emissions of XXX MMTCO2e
++ Logging residuals not used in bioenergy production contributed emissions of 
+  1. XXX MMTCO2e resulting from anthropogenic burning of logging residuals
+  2. XXX MMTCO2e resulting from decomposition of loggin residuals left unburned
 + Un-utilized slash from non-commercial management activities on National Forest System lands contributed emissions of XXX MMTCO2e
 + Forest Inventory and Analysis re-sample data has been used in the southeast to quantify removals resulting from non-commercial management activity and could be used for this purpose in California
 + The [Prescribed Fire Information Reporting System](https://ssl.arb.ca.gov/pfirs/) (PFIRS) may be a usefull tool in quantifying emissions from pile burns and prescribed fire. However, at this time it is not a requirement for California Air Quality Management Districts to report emissions through this system, and thus it is not comprehensive. It is a requirment that prescribed fires and pile burns on National Forest System Lands are reported through PFIRS. It is not possible at this point to associate burns in PFIRS with commercial harvest activities.
